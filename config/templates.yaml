@@ -1,0 +1,19 @@
+# User overrides replace the default template list for a given intent.
+connection_hunt:
+  - pattern: |
+      You're circling **{concept}**. Found **{count}** notes:
+
+      {list}
+
+      Densest cluster: **{first_note}** — walk its graph?
+    slots: [concept, count, list, first_note]
+contradiction_check:
+  - pattern: |
+      ⚖️ **#{tag_a}** ({count_a}) vs **#{tag_b}** ({count_b})
+
+      **Shared / bridging notes:**
+      {bridging}
+
+      **Direct oppositions:**
+      {opposing}
+    slots: [tag_a, tag_b, count_a, count_b, bridging, opposing]

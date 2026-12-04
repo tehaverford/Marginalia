@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+marginalia/__init__.py
+marginalia/__main__.py
+marginalia/cli.py
+marginalia/engine.py
+marginalia/intents.py
+marginalia/queries.py
+marginalia/tui.py
+marginalia/vault.py
+marginalia.egg-info/PKG-INFO
+marginalia.egg-info/SOURCES.txt
+marginalia.egg-info/dependency_links.txt
+marginalia.egg-info/entry_points.txt
+marginalia.egg-info/requires.txt
+marginalia.egg-info/top_level.txt
+tests/test_core.py

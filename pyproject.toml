@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marginalia"
+version = "0.1.0"
+description = "A deterministic, local-first graph companion for Obsidian vaults"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Marginalia contributors"}]
+dependencies = [
+  "networkx>=3.2", "pyyaml>=6.0", "rich>=13.7", "textual>=0.52",
+  "watchdog>=4.0", "markdown-it-py>=3.0", "python-frontmatter>=1.0",
+  "rapidfuzz>=3.9", "typer>=0.12"
+]
+
+[project.scripts]
+marginalia = "marginalia.__main__:app"
+
+[tool.setuptools.packages.find]
+include = ["marginalia*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
